@@ -1,0 +1,24 @@
+{
+	"extensions_index": 1,
+	"extensions": [
+		{
+			"id": "dice-3d",
+			"version": "0.1.1",
+			"api": 1,
+			"min_app": "0.1.5",
+			"name": {
+				"en": "3D dice",
+				"de": "3D-Würfel"
+			},
+			"description": {
+				"en": "Rolls real dice: what lies on top after the throw is the result. Hidden and public rolls as chosen in the dice tray.",
+				"de": "Wirft echte Würfel: Was nach dem Wurf oben liegt, ist das Ergebnis. Verdeckt oder öffentlich wie in der Würfelschale gewählt."
+			},
+			"size": 238643,
+			"sha256": "2d6015e34e4660b7eaa8f2a029b8a827c1bad0fcc8496b5a3f90ec4aec028013",
+			"download": "dice-3d.timp",
+			"updated": "2026-12-27",
+			"image": "dice-3d.png"
+		}
+	]
+}
