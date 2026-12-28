@@ -19,6 +19,25 @@
 			"download": "dice-3d.timp",
 			"updated": "2026-12-27",
 			"image": "dice-3d.png"
+		},
+		{
+			"id": "led-light",
+			"version": "0.1.2",
+			"api": 1,
+			"min_app": "0.1.6",
+			"name": {
+				"en": "Light",
+				"de": "Licht"
+			},
+			"description": {
+				"en": "LED strips on an ESP32 with WLED follow the game: moods for scenes, battle, weather and time of day, light for hits, natural 20s and spells, and the seat of whoever's turn it is.",
+				"de": "LED-Schläuche an einem ESP32 mit WLED folgen dem Spiel: Stimmungen für Szenen, Kampf, Wetter und Tageszeit, Licht für Treffer, natürliche 20 und Zauber, und der Platz der Person, die am Zug ist."
+			},
+			"size": 238558,
+			"sha256": "4dba9477971b83989e797a1a9a3c506ae64ea9d10c83074338898f815c86de2e",
+			"download": "led-light.timp",
+			"updated": "2026-12-29",
+			"image": "led-light.png"
 		}
 	]
 }
