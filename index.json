@@ -3,26 +3,26 @@
 	"extensions": [
 		{
 			"id": "dice-3d",
-			"version": "0.1.1",
+			"version": "0.2.0",
 			"api": 1,
-			"min_app": "0.1.5",
+			"min_app": "0.1.6",
 			"name": {
 				"en": "3D dice",
 				"de": "3D-Würfel"
 			},
 			"description": {
-				"en": "Rolls real dice: what lies on top after the throw is the result. Hidden and public rolls as chosen in the dice tray.",
-				"de": "Wirft echte Würfel: Was nach dem Wurf oben liegt, ist das Ergebnis. Verdeckt oder öffentlich wie in der Würfelschale gewählt."
+				"en": "Turns the dice tray into a dice room: choose the dice, click and watch them roll. What lies on top is the result. Up to 100 dice, from d2 to d20 and d100, with 45 looks, ten of them animated, favourites, advantage and disadvantage. Resin, wood, bone, glass, stone and metal differ in weight, rolling and sound. Lay the room out with velvet, felt, leather, wood, stone, metal or ice: the dice fall and sound accordingly. When they go they dissolve in smoke, melt, burn out, shatter or sink into a portal. All rolls can fall in the room or over the map, hidden or shown to the players.",
+				"de": "Macht aus der Würfelschale einen Würfelraum: Würfel aussuchen, klicken und zusehen, wie sie rollen. Was oben liegt, ist das Ergebnis. Bis zu 100 Würfel von W2 bis W20 und W100, mit 45 Aussehen, zehn davon bewegt, gemerkten Würfen, Vorteil und Nachteil. Harz, Holz, Knochen, Glas, Stein und Metall unterscheiden sich in Gewicht, Rollen und Klang. Der Raum lässt sich mit Samt, Filz, Leder, Holz, Stein, Metall oder Eis auslegen: Danach richten sich Fallen und Klang. Zum Schluss lösen sie sich in Rauch auf, schmelzen, verglühen, zerspringen oder versinken in einem Portal. Alle Würfe können im Raum oder über der Karte fallen, verdeckt oder für die Spieler sichtbar."
 			},
-			"size": 238643,
-			"sha256": "2d6015e34e4660b7eaa8f2a029b8a827c1bad0fcc8496b5a3f90ec4aec028013",
+			"size": 603343,
+			"sha256": "7282078c0c9951c4785f65e532a165fc3c57eca035589a5171005950c609e308",
 			"download": "dice-3d.timp",
-			"updated": "2026-12-27",
+			"updated": "2026-12-29",
 			"image": "dice-3d.png"
 		},
 		{
 			"id": "led-light",
-			"version": "0.1.2",
+			"version": "0.1.3",
 			"api": 1,
 			"min_app": "0.1.6",
 			"name": {
@@ -33,8 +33,8 @@
 				"en": "LED strips on an ESP32 with WLED follow the game: moods for scenes, battle, weather and time of day, light for hits, natural 20s and spells, and the seat of whoever's turn it is.",
 				"de": "LED-Schläuche an einem ESP32 mit WLED folgen dem Spiel: Stimmungen für Szenen, Kampf, Wetter und Tageszeit, Licht für Treffer, natürliche 20 und Zauber, und der Platz der Person, die am Zug ist."
 			},
-			"size": 238558,
-			"sha256": "4dba9477971b83989e797a1a9a3c506ae64ea9d10c83074338898f815c86de2e",
+			"size": 268140,
+			"sha256": "2d840d1760f9c6882eca77f3c4e4f2a74d4ffffdbee6fe51685cfd9c2d92ca26",
 			"download": "led-light.timp",
 			"updated": "2026-12-29",
 			"image": "led-light.png"
