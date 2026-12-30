@@ -1,0 +1,155 @@
+{
+	"art_index": 1,
+	"styles": [
+		{
+			"id": "engraving",
+			"version": "1.0.0",
+			"name": {
+				"en": "Wood engraving",
+				"de": "Holzstich"
+			},
+			"description": {
+				"en": "Coloured engravings like the plates of an old natural history book.",
+				"de": "Farbige Holzstiche wie die Tafeln eines alten Naturkundebuchs."
+			},
+			"size": 31843288,
+			"sha256": "6b95e500b7c33303c31c1bcd980fafcbe3752574b0c9432dd762b88f443932f7",
+			"download": "engraving.timp",
+			"image": "engraving.webp",
+			"pictures": 85,
+			"previews": [
+				{
+					"file": "engraving-01.webp",
+					"name": {
+						"en": "Theme picture: big city",
+						"de": "Themenbild: Großstadt"
+					}
+				},
+				{
+					"file": "engraving-02.webp",
+					"name": {
+						"en": "Theme picture: witch's swamp",
+						"de": "Themenbild: Hexensumpf"
+					}
+				},
+				{
+					"file": "engraving-03.webp",
+					"name": {
+						"en": "Theme picture: volcano fortress",
+						"de": "Themenbild: Vulkanfestung"
+					}
+				},
+				{
+					"file": "engraving-04.webp",
+					"name": {
+						"en": "Class: wizard",
+						"de": "Klasse: Magier"
+					}
+				},
+				{
+					"file": "engraving-05.webp",
+					"name": {
+						"en": "Class: fighter",
+						"de": "Klasse: Kämpfer"
+					}
+				},
+				{
+					"file": "engraving-06.webp",
+					"name": {
+						"en": "Species: dwarf",
+						"de": "Spezies: Zwerg"
+					}
+				},
+				{
+					"file": "engraving-07.webp",
+					"name": {
+						"en": "Condition: poisoned",
+						"de": "Zustand: Vergiftet"
+					}
+				},
+				{
+					"file": "engraving-08.webp",
+					"name": {
+						"en": "Symbol: spinning wheel of fate",
+						"de": "Symbol: Spinnrad des Schicksals"
+					}
+				}
+			]
+		},
+		{
+			"id": "painted",
+			"version": "1.0.0",
+			"name": {
+				"en": "Painted",
+				"de": "Gemalt"
+			},
+			"description": {
+				"en": "Detailed fantasy paintings with glowing light and deep shadows.",
+				"de": "Detailreiche Fantasy-Gemälde mit leuchtendem Licht und tiefen Schatten."
+			},
+			"size": 7250005,
+			"sha256": "943569b51da88e599216922ae228aa2e6901953af1f518f5949086054611c087",
+			"download": "painted.timp",
+			"image": "painted.webp",
+			"pictures": 16,
+			"previews": [
+				{
+					"file": "painted-01.webp",
+					"name": {
+						"en": "Theme picture: volcano fortress",
+						"de": "Themenbild: Vulkanfestung"
+					}
+				},
+				{
+					"file": "painted-02.webp",
+					"name": {
+						"en": "Theme picture: fairy forest",
+						"de": "Themenbild: Feenwald"
+					}
+				},
+				{
+					"file": "painted-03.webp",
+					"name": {
+						"en": "Theme picture: sky islands",
+						"de": "Themenbild: Himmelsinseln"
+					}
+				},
+				{
+					"file": "painted-04.webp",
+					"name": {
+						"en": "Theme picture: big city",
+						"de": "Themenbild: Großstadt"
+					}
+				},
+				{
+					"file": "painted-05.webp",
+					"name": {
+						"en": "Theme picture: desert temple",
+						"de": "Themenbild: Wüstentempel"
+					}
+				},
+				{
+					"file": "painted-06.webp",
+					"name": {
+						"en": "Creature: dragon",
+						"de": "Kreatur: Drache"
+					}
+				},
+				{
+					"file": "painted-07.webp",
+					"name": {
+						"en": "People: card players",
+						"de": "Personen: Kartenrunde"
+					}
+				},
+				{
+					"file": "painted-08.webp",
+					"name": {
+						"en": "Place: witch's hut",
+						"de": "Ort: Hexenhütte"
+					}
+				}
+			]
+		}
+	]
+}
