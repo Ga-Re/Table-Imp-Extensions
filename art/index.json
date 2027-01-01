@@ -3,7 +3,7 @@
 	"styles": [
 		{
 			"id": "engraving",
-			"version": "1.0.0",
+			"version": "1.1.0",
 			"name": {
 				"en": "Wood engraving",
 				"de": "Holzstich"
@@ -12,11 +12,11 @@
 				"en": "Coloured engravings like the plates of an old natural history book.",
 				"de": "Farbige Holzstiche wie die Tafeln eines alten Naturkundebuchs."
 			},
-			"size": 31843288,
-			"sha256": "6b95e500b7c33303c31c1bcd980fafcbe3752574b0c9432dd762b88f443932f7",
+			"size": 55191747,
+			"sha256": "ceb0ef0a6da51bb9e9cd84e81ce7ff5a1865c868e5872b1b4094dbc397056125",
 			"download": "engraving.timp",
 			"image": "engraving.webp",
-			"pictures": 85,
+			"pictures": 123,
 			"previews": [
 				{
 					"file": "engraving-01.webp",
@@ -73,12 +73,33 @@
 						"en": "Symbol: spinning wheel of fate",
 						"de": "Symbol: Spinnrad des Schicksals"
 					}
+				},
+				{
+					"file": "engraving-09.webp",
+					"name": {
+						"en": "Break: washing day at the troll",
+						"de": "Pause: Waschtag am Troll"
+					}
+				},
+				{
+					"file": "engraving-10.webp",
+					"name": {
+						"en": "Break: library",
+						"de": "Pause: Bibliothek"
+					}
+				},
+				{
+					"file": "engraving-11.webp",
+					"name": {
+						"en": "Token: dragon",
+						"de": "Token: Drache"
+					}
 				}
 			]
 		},
 		{
 			"id": "painted",
-			"version": "1.0.0",
+			"version": "1.1.0",
 			"name": {
 				"en": "Painted",
 				"de": "Gemalt"
@@ -87,11 +108,11 @@
 				"en": "Detailed fantasy paintings with glowing light and deep shadows.",
 				"de": "Detailreiche Fantasy-Gemälde mit leuchtendem Licht und tiefen Schatten."
 			},
-			"size": 7250005,
-			"sha256": "943569b51da88e599216922ae228aa2e6901953af1f518f5949086054611c087",
+			"size": 15809391,
+			"sha256": "586d58db12e71b96b2fea4ef6c6ea610703f9397141a41bf4d89b74b672a9511",
 			"download": "painted.timp",
 			"image": "painted.webp",
-			"pictures": 16,
+			"pictures": 54,
 			"previews": [
 				{
 					"file": "painted-01.webp",
@@ -147,6 +168,27 @@
 					"name": {
 						"en": "Place: witch's hut",
 						"de": "Ort: Hexenhütte"
+					}
+				},
+				{
+					"file": "painted-09.webp",
+					"name": {
+						"en": "Break: breakfast on the dragon",
+						"de": "Pause: Frühstück auf dem Drachen"
+					}
+				},
+				{
+					"file": "painted-10.webp",
+					"name": {
+						"en": "Break: camp fire",
+						"de": "Pause: Lagerfeuer"
+					}
+				},
+				{
+					"file": "painted-11.webp",
+					"name": {
+						"en": "Token: undead",
+						"de": "Token: Untoter"
 					}
 				}
 			]

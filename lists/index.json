@@ -1,0 +1,261 @@
+{
+	"lists_index": 1,
+	"packs": [
+		{
+			"id": "court",
+			"version": "1.0.0",
+			"name": {
+				"en": "Court and intrigue",
+				"de": "Hof und Intrige"
+			},
+			"description": {
+				"en": "Noble houses with coats of arms, offices at court and secrets that make people powerful or poor. For palaces, balls and quiet conversations behind curtains.",
+				"de": "Adelshäuser mit Wappen, Ämter bei Hof und Geheimnisse, die mächtig oder arm machen. Für Paläste, Bälle und leise Gespräche hinter Vorhängen."
+			},
+			"icon": "crown",
+			"size": 6676,
+			"sha256": "806f195b646e58bc59f218d2c0424187dfef5f3f4dc24b323b26c09b66a994f5",
+			"download": "court.timp",
+			"lists": [
+				{
+					"en": "Noble houses",
+					"de": "Adelshäuser"
+				},
+				{
+					"en": "Offices at court",
+					"de": "Ämter"
+				},
+				{
+					"en": "Secrets of the court",
+					"de": "Geheimnisse"
+				},
+				{
+					"en": "Coats of arms",
+					"de": "Wappen"
+				},
+				{
+					"en": "Mottos",
+					"de": "Wahlsprüche"
+				},
+				{
+					"en": "Standing of a house",
+					"de": "Ansehen eines Hauses"
+				},
+				{
+					"en": "Quarrels",
+					"de": "Streitigkeiten"
+				},
+				{
+					"en": "Family secrets",
+					"de": "Familiengeheimnisse"
+				}
+			],
+			"entries": 142,
+			"generators": [
+				{
+					"en": "Noble house",
+					"de": "Adelshaus"
+				}
+			],
+			"examples": [
+				{
+					"en": "House Kestrel – a blindfolded falcon. “Never twice.”",
+					"de": "Haus Turmfalk – Ein Falke mit Augenbinde. „Nie zweimal.“"
+				},
+				{
+					"en": "… listens at a hidden door behind the throne.",
+					"de": "… lauscht an einer verborgenen Tür hinter dem Thron."
+				}
+			]
+		},
+		{
+			"id": "deep",
+			"version": "1.0.0",
+			"name": {
+				"en": "Underground and dungeons",
+				"de": "Unterreich und Verliese"
+			},
+			"description": {
+				"en": "Peoples of the caves, strange finds, sounds in the dark and traps, plus a generator that furnishes a dungeon room.",
+				"de": "Höhlenvölker, seltsame Funde, Geräusche im Dunkeln und Fallen, dazu ein Generator, der einen Raum im Verlies einrichtet."
+			},
+			"icon": "gem",
+			"size": 6802,
+			"sha256": "a3ea2b0da8959c92efaf9056101b423033f350bc8a5f5482176f47dd59e2b8cc",
+			"download": "deep.timp",
+			"lists": [
+				{
+					"en": "Cave peoples",
+					"de": "Höhlenvölker"
+				},
+				{
+					"en": "Odd finds",
+					"de": "Seltsame Funde"
+				},
+				{
+					"en": "Sounds in the dark",
+					"de": "Geräusche"
+				},
+				{
+					"en": "Traps",
+					"de": "Fallen"
+				},
+				{
+					"en": "Rooms of a dungeon",
+					"de": "Räume eines Verlieses"
+				},
+				{
+					"en": "Light and air",
+					"de": "Licht und Luft"
+				},
+				{
+					"en": "Who is here",
+					"de": "Wer hier ist"
+				}
+			],
+			"entries": 114,
+			"generators": [
+				{
+					"en": "Dungeon room",
+					"de": "Raum im Verlies"
+				}
+			],
+			"examples": [
+				{
+					"en": "Kitchen full of rusty cauldrons. Somebody hums a lullaby.",
+					"de": "Küche voller rostiger Kessel. Jemand summt ein Wiegenlied."
+				},
+				{
+					"en": "A bundle of dried mushrooms, neatly labelled “no”",
+					"de": "Ein Bündel getrockneter Pilze, ordentlich mit „Nein“ beschriftet"
+				}
+			]
+		},
+		{
+			"id": "sea",
+			"version": "1.0.0",
+			"name": {
+				"en": "Sea and harbour",
+				"de": "Meer und Hafen"
+			},
+			"description": {
+				"en": "Crews, ships and their cargo, and what is whispered on the quay. For harbour towns, coasts and long voyages.",
+				"de": "Mannschaften, Schiffe und ihre Ladung, dazu alles, was am Kai geflüstert wird. Für Hafenstädte, Küsten und lange Überfahrten."
+			},
+			"icon": "waves",
+			"size": 7492,
+			"sha256": "b3f22d9ab6449eeba95416cf0a17938a1223bdac69333f3abd2ae7520774b4c1",
+			"download": "sea.timp",
+			"lists": [
+				{
+					"en": "Sailors",
+					"de": "Seeleute"
+				},
+				{
+					"en": "Ship names",
+					"de": "Schiffsnamen"
+				},
+				{
+					"en": "Kinds of ship",
+					"de": "Schiffsarten"
+				},
+				{
+					"en": "State of the ship",
+					"de": "Zustand des Schiffes"
+				},
+				{
+					"en": "Cargo",
+					"de": "Ladung"
+				},
+				{
+					"en": "Secrets on board",
+					"de": "Geheimnisse an Bord"
+				},
+				{
+					"en": "Harbour rumours",
+					"de": "Hafengerüchte"
+				}
+			],
+			"entries": 152,
+			"generators": [
+				{
+					"en": "Ship",
+					"de": "Schiff"
+				}
+			],
+			"examples": [
+				{
+					"en": "Third Attempt – broad cog for heavy goods. The pumps never stop.",
+					"de": "Dritter Versuch – Bauchige Kogge für schwere Güter. Die Pumpen stehen nie still."
+				},
+				{
+					"en": "At low tide you can see stairs leading down from the seabed.",
+					"de": "Bei Ebbe sieht man Stufen, die vom Meeresgrund weiter nach unten führen."
+				}
+			]
+		},
+		{
+			"id": "wild",
+			"version": "1.0.0",
+			"name": {
+				"en": "Wilderness and travel",
+				"de": "Wildnis und Reise"
+			},
+			"description": {
+				"en": "People on the road, places to camp, signs in the sky and herbs by the wayside. For long marches between two adventures.",
+				"de": "Leute auf der Straße, Lagerplätze, Zeichen am Himmel und Kräuter am Wegrand. Für lange Märsche zwischen zwei Abenteuern."
+			},
+			"icon": "compass",
+			"size": 6597,
+			"sha256": "2044eeaa29fef5a447b893fc6209d4f29ca9631c4ad99b61b06038b3b442899c",
+			"download": "wild.timp",
+			"lists": [
+				{
+					"en": "Travellers",
+					"de": "Reisende"
+				},
+				{
+					"en": "Places to camp",
+					"de": "Lagerplätze"
+				},
+				{
+					"en": "Weather signs",
+					"de": "Wetterzeichen"
+				},
+				{
+					"en": "Herbs",
+					"de": "Kräuter"
+				},
+				{
+					"en": "Places by the way",
+					"de": "Orte am Weg"
+				},
+				{
+					"en": "Traces",
+					"de": "Spuren"
+				},
+				{
+					"en": "What is hidden here",
+					"de": "Was hier verborgen ist"
+				}
+			],
+			"entries": 116,
+			"generators": [
+				{
+					"en": "Place by the way",
+					"de": "Fundort am Weg"
+				}
+			],
+			"examples": [
+				{
+					"en": "Field of scarecrows, far too many of them",
+					"de": "Feld voller Vogelscheuchen, es sind viel zu viele"
+				},
+				{
+					"en": "Swallows fly low: rain by evening",
+					"de": "Die Schwalben fliegen tief: Regen bis zum Abend"
+				}
+			]
+		}
+	]
+}

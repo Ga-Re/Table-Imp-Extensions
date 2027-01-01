@@ -1,4 +1,4 @@
-# Table Imp – extensions and picture styles
+# Table Imp – extensions, picture styles and lists for the generators
 
 The extensions [Table Imp](https://github.com/Ga-Re/Table-Imp) offers in **Marketplace → Extensions**.
 
@@ -19,8 +19,22 @@ you have no picture of your own.
 
 | Style | Pictures so far |
 |---|---|
-| Painted | 16 theme pictures |
-| Wood engraving | 16 theme pictures, 69 compendium pictures (classes, species, conditions, feats, backgrounds) |
+| Painted | 16 theme pictures, 24 pictures for breaks, one for every kind of creature |
+| Wood engraving | 16 theme pictures, 24 pictures for breaks, one for every kind of creature, 69 compendium pictures (classes, species, conditions, feats, backgrounds) |
 
 More pictures follow with updates. `art/index.json` lists the styles with size and SHA-256; the app checks both after a download. Every style also
 brings a description for picture AIs and a folder `references` with finished pictures to give along, so that you can make matching pictures yourself. The pictures were made with AI tools.
+
+## Lists for the generators
+
+`lists/` holds the packages of **Marketplace → Generator lists**: lists and whole generators for certain surroundings, in English and German. They need a
+version of Table Imp with that area in the marketplace.
+
+| Package | Generator | What is in it |
+|---|---|---|
+| Sea and harbour | Ship | sailors, ship names, cargo, secrets on board, harbour rumours |
+| Underground and dungeons | Dungeon room | cave peoples, odd finds, sounds in the dark, traps |
+| Court and intrigue | Noble house | houses, coats of arms, offices at court, secrets |
+| Wilderness and travel | Place by the way | travellers, camps, weather signs, herbs |
+
+They hold texts only. `lists/index.json` lists them with size and SHA-256; the app checks both after a download.
